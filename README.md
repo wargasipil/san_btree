@@ -12,6 +12,14 @@ Module: `github.com/wargasipil/san_btree` (Go 1.26). Dependencies:
 user, 2026-11-12: "Yes, use edsezf later") and `golang.org/x/sys` (file
 lock, madvise). `go.etcd.io/bbolt` only in the benchmarks.
 
+## Install
+
+```sh
+go get github.com/wargasipil/san_btree
+```
+
+It needs Go 1.26 or newer.
+
 ## Use
 
 ```go
@@ -804,3 +812,7 @@ keys):
   shared 4 KB blocks (see Reading while writing): 1028 to 15 allocations.
 - The crc32 is still checked for every entry; it is about a fifth of the
   time left.
+
+## License
+
+Apache License 2.0: see [LICENSE](LICENSE).
